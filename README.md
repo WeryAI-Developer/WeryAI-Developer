@@ -38,12 +38,16 @@
 | **Japanese Name Generator** | Authentic kanji, kana, romaji, and deep meanings for anime/OC characters | [Generate Names](https://www.wery.ai/en/@Wery-Manager-AI-Expert-Workspace/japanese-name-generator) |
 | **AI Baby Generator &amp; Sona** | Future baby portraits, Sona astrology, and personalized readings | [AI Baby](https://www.wery.ai/en/@Zeny-Design-AI-Expert-Workspace/ai-baby-generator) · [Sona AI](https://www.wery.ai/en/@Sona-Buddy-AI-Expert-Workspace/sona) |
 
-### Open-Source &amp; Developer Assets
+### Open-Source, Datasets &amp; Agent Skills
 
-| Repository | Description |
-| --- | --- |
-| **[awesome-ai-video-benchmarks](https://github.com/WeryAI-Developer/awesome-ai-video-benchmarks)** | 50 standardized cross-model prompts (Markdown / JSON / CSV), 2026 model spec matrix, and 5-axis rubric for Seedance 2.5, Kling 4.0, Veo 3.1, Midjourney Niji 8, and GPT Image 2.5. |
-| **[weryai-api-skill](https://github.com/WeryAI-Developer/weryai-api-skill)** | Cross-platform agent skill for **OpenClaw**, **Cursor**, **Claude Code**, and **Codex** to integrate Wery AI API capabilities directly into coding workflows. |
+| Resource | Platform | Description |
+| --- | --- | --- |
+| **[awesome-ai-video-benchmarks](https://github.com/WeryAI-Developer/awesome-ai-video-benchmarks)** | GitHub | 50 standardized cross-model prompts (Markdown / JSON / CSV), 2026 model spec matrix, and 5-axis rubric for Seedance 2.5, Kling 4.0, Veo 3.1, Midjourney Niji 8, GPT Image 2.5, and Nano Banana 3. |
+| **[wery-ai-video-image-benchmarks-2026](https://huggingface.co/datasets/fanww/wery-ai-video-image-benchmarks-2026)** | Hugging Face | Open Parquet/CSV benchmark dataset mirror for programmatic evaluation and reproducible multi-model scoring. |
+| **[weryai-api-skill](https://github.com/WeryAI-Developer/weryai-api-skill)** | GitHub | Cross-platform agent skill for **OpenClaw**, **Cursor**, **Claude Code**, and **Codex** to integrate Wery AI API capabilities directly into coding workflows. |
+| **[Wery AI Video Benchmarks Skill](https://clawhub.ai/fwwdn/wery-ai-video-benchmarks)** | ClawHub | OpenClaw skill packing the 50 cross-model benchmark prompts and 5-axis evaluation rubric. |
+| **[Wery Creative Workflows Skill](https://clawhub.ai/fwwdn/wery-creative-workflows)** | ClawHub | OpenClaw skill for multi-stage AI storytelling, character sheets, slides, and video production on Wery. |
+| **[Wery AI Prompt Engineering Kit](https://clawhub.ai/fwwdn/wery-ai-prompt-engineering-kit)** | ClawHub | OpenClaw skill with structured prompt templates for Seedance 2.5, Kling 4.0, Niji 8, and Nano Banana 3 ([guide](https://www.wery.ai/en/blogs/model-guides/nano-banana-3)). |
 
 ### Connect with Wery
 
